@@ -1,0 +1,1 @@
+'''<nowiki>[</nowiki>''' [[Home]] <nowiki>|</nowiki> [[6502 CPU Specification]] <nowiki>|</nowiki> [[Emulator Library]] <nowiki>|</nowiki> [[FAQ]] '''<nowiki>]</nowiki>'''
